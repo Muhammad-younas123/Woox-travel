@@ -1,8 +1,9 @@
-First Download the Project and paste in C:\xampp\htdocs\wooxtravel.
-Go to http://localhost/phpmyadmin/ and create database wooxtravel.
-Then import the sql file which is located in C:\xampp\htdocs\wooxtravel\SQL_FILE
-admin email: muhammadnaimatullahkhan99@gmail.com
-admin password : muhammadnaimatullahkhan99@gmail.com
-You can see users credential from database you created at phpmyadmin.
-user email: muhammadnaimatullahkhan99@gmail.com
-user pass: muhammadnaimatullahkhan99@gmail.com
+# Woox Travel
+
+1. Download the project and paste it in `C:\xampp\htdocs\wooxtravel`.
+2. Go to http://localhost/phpmyadmin/ and create a database named `wooxtravel`.
+3. Import the SQL file located at `C:\xampp\htdocs\wooxtravel\SQL_FILE`.
+4. Default credentials for testing:
+   - Admin: admin@example.com / admin123
+   - User: user@example.com / user123
+5. You can see and change credentials in the database via phpMyAdmin.
